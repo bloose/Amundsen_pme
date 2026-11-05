@@ -1,4 +1,4 @@
-# NGPT
+# Amundsen_pme
 Code in support of GRL manuscript 
 
 ### The Ocean’s eye view of precipitation in the Eastern Amundsen Sea, Antarctica 
@@ -7,7 +7,7 @@ Code in support of GRL manuscript
 
 Authors
 --------
-[Brice Loose](https://bloose.github.io)<sup>1</sup>, Virginia Cousens<sup>2</sup> , Louise Biddle<sup>3</sup> , and Karen Heywood<sup>4</sup>
+[Brice Loose](https://bloose.github.io)<sup>1,2</sup>, Virginia Cousens<sup>2</sup> , Louise Biddle<sup>3</sup> , and Karen Heywood<sup>4</sup>
 
 1: [Institute for Marine and Antarctic Studies](), University of Tasmania, TAS, Australia .<br>
 2: [URI Graduate School of Oceanography](), Narragansett, RI USA<br>
@@ -28,15 +28,16 @@ Coding performed in Python. Solubility functions need to be installed separately
 
 To execute, download all files into the same directory.
 
->> ;  %- Run this at the Matlab command prompt should generate figures.
-
+>> WMA_boot_clean.ipynb;  %- Run in Jupyter to see WMA model output.
+>> OMP_boot_clean.ipynb;  %- Run in Jupyter to see OMP model output.
+>> pme_AEWcorr_oot_clean.ipynb;  %- Run in Jupyter to see gas exchange correction and noble gas calculation.
 
 Support
 -------
-This work was supported by a grant from the National Science Foundation, Award #.
+This work was supported by a grant from the National Science Foundation, Award #2148473.
 
 Acknowledgments
 ----------------
-This research was supported by an award from the National Science Foundation Office of Polar Programs #1341630. 
+This research was supported by an award from the National Science Foundation Chemical Oceanography Program #2148473. 
 
 **Thanks** to Cesar Rocha (crocha@ucsd.edu) for providing this template and example to follow.
