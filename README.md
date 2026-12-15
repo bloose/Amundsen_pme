@@ -2,7 +2,7 @@
 Code in support of GRL manuscript 
 
 ### The Ocean’s eye view of precipitation in the Eastern Amundsen Sea, Antarctica 
-### DOI: TBD
+### DOI: [https://doi.org/10.5281/zenodo.23970849](https://doi.org/10.5281/zenodo.23970849)
 ============
 
 Authors
