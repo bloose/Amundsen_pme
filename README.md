@@ -29,9 +29,9 @@ Coding performed in Python. Solubility functions need to be installed separately
 To execute, download all files into the same directory.
 
 
-> WMA_boot_clean.ipynb;  %- Run in Jupyter to see WMA model output.
+> WMA_boot_clean.ipynb;  %- Run in Jupyter to see WMA model output. \\
 > OMP_boot_clean.ipynb;  %- Run in Jupyter to see OMP model output.
-> pme_AEWcorr_oot_clean.ipynb;  %- Run in Jupyter to see gas exchange correction and noble gas calculation.
+> pme_AEWcorr_boot_clean.ipynb;  %- Run in Jupyter to see gas exchange correction and noble gas calculation.
 
 Support
 -------
